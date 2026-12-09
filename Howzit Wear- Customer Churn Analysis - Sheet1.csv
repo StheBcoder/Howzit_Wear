@@ -1,0 +1,36 @@
+CustomerID,Age,Gender,Location ,First_Purchase_Date,Last_Purchase_Date,Total_Orders ,Total_Spent,Avg_Order_Value,Days_Since_Last_Purchase,Last_Channel,Last_Category,Churned
+C001,22,Female,Soweto,2025-01-15,2026-10-20,5,2450,490,25,TikTok,Hoodies,No
+C002,27,Female,Sandton,2025-02-10,2026-06-15,1,650,650,152,TikTok,Dresses,Yes
+C003,19,Female,Pretoria,2025-03-05,2026-11-01,8,5200,650,13,Instagram,Jeans,No
+C004,31,Male,Durban ,2025-01-20,2026-05-30,2,1100,550,168,Website,Sneakers,Yes
+C005,24,Female,Soweto,2025-04-12,2026-10-28,6,3100,517,17,In-store,Hoodies,No 
+C006,29,Male,Cape Town,2025-02-28,2026-07-10,1,899,899,127,TikTok,Jeans,Yes
+C007,21,Female,Sandton,2025-05-01,2026-11-05,4,2800,700,9,Instagram,Dresses,No
+C008,26,Female,Soweto,2025-01-08,2026-04-18,3,1450,483,210,TikTok,Hoodies,Yes
+C009,33,Male,Pretoria,2025-03-15,2026-10-15,7,4300,614,30,In-store,Sneakers,No
+C010,23,Female,Durban ,2025-06-20,2026-08-25,1,550,550,81,Instagram,Dresses,No
+C011,20,Female,Soweto,2025-02-14,2026-03-10,2,980,490,249,TikTok,Hoodies,Yes
+C012,28,Male,Sandton,2025-01-30,2026-11-10,9,6800,756,4,Website,Jeans,No
+C013,25,Female,Cape Town,2025-04-05,2026-09-12,3,1750,583,63,Instagram,Dresses,No
+C014,30,Female,Pretoria,2025-02-01,2026-05-05,1,720,720,198,TikTok,Sneakers,Yes
+C015,22,Male,Soweto,2025-05-18,2026-10-30,5,2950,590,15,In-store,Hoodies,No
+C016,26,Female,Durban ,2025-03-22,2026-07-20,2,1250,625,117,TikTok,Dresses,Yes
+C017,24,Female,Cape Town,2025-01-12,2026-11-08,6,3400,567,6,In-store,Hoodies,No
+C018,29,Male,Pretoria,2025-05-10,2026-04-30,1,780,780,198,Website,Jeans,Yes
+C019,21,Female,Cape Town,2025-02-18,2026-10-25,4,2100,525,20,Instagram,Hoodies,No
+C020,32,Female,Sandton,2025-01-25,2026-06-05,2,1600,800,162,Website,Dresses,Yes
+C021,23,Male,Soweto,2025-04-28,2026-11-12,3,1450,483,2,TikTok,Sneakers,No
+C022,27,Female,Durban ,2025-03-08,2026-09-18,5,2900,580,57,Instagram,Jeans,No
+C023,19,Female,Pretoria,2025-06-15,2026-05-12,1,499,499,186,TikTok,Hoodies,Yes
+C024,30,Male,Cape Town,2025-02-05,2026-10-18,8,5600,700,27,In-store,Jeans,No
+C025,25,Female,Soweto,2025-01-18,2026-08-10,1,620,620,96,TikTok,Dresses,Yes
+C026,28,Female,Sandton,2025-04-20,2026-11-11,7,4800,686,3,Instagram,Dresses,No
+C027,22,Male,Durban ,2025-03-30,2026-07-28,2,980,490,109,TikTok,Sneakers,Yes
+C028,31,Female,Pretoria,2025-02-22,2026-10-22,4,2600,650,23,Website,Hoodies,No
+C029,20,Female,Soweto,2025-05-25,2026-06-18,1,550,550,149,TikTok,Hoodies,Yes
+C030,26,Male,Sandton,2025-01-15,2026-11-03,6,3900,650,11,In-store,Sneakers,No
+C031,24,Female,Cape Town,2025-03-12,2026-11-25,3,1890,630,50,Instagram,Jeans,No
+C032,29,Female,Soweto,2025-02-08,2026-04-05,2,1050,525,223,TikTok,Dresses,Yes
+C033,23,Male,Pretoria,2025-04-15,2026-10-29,5,3200,640,16,TikTok,Hoodies,No
+C034,27,Female,Durban ,2025-01-28,2026-08-30,1,680,680,76,Instagram,Dresses,No
+C035,21,Female,Sandton,2025-06-01,2026-05-22,2,1150,575,176,TikTok,Jeans,Yes
